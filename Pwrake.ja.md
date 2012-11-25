@@ -1,4 +1,3 @@
-## Pwrake
 **Pwrake** - Rakeの並列分散拡張
 
 ## 特徴
