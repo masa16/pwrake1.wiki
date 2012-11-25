@@ -39,6 +39,16 @@
 
         $ pwrake --hostfile=hosts
 
+## その他のオプション
+
+    -L, --logfile [FILE]                [Pw] Write log to FILE
+        --ssh-opt, --ssh-option OPTION  [Pw] Option passed to SSH
+        --pwrake-conf [FILE]            Pwrake configuation file in YAML:
+
+* `pwrake_conf.yaml` : このファイルが当該ディレクトリに存在すれば、これを読んでオプションを設定する。詳細は...
+
+## Gfarm 関連
+
 ## Tested Platform
 * Ruby 1.9.3, 2.0.0-preview1
 * Rake 0.9.2.2
