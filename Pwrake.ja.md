@@ -45,8 +45,7 @@
         --ssh-opt, --ssh-option OPTION  [Pw] Option passed to SSH
         --pwrake-conf [FILE]            Pwrake configuation file in YAML:
 
-* `pwrake_conf.yaml` : このファイルが当該ディレクトリに存在すれば、これを読んでオプションを設定する。
-　これによりPwrakeオプションをコマンドラインに記述する手間を省くことができる。詳細は...
+* `pwrake_conf.yaml` : このファイルが当該ディレクトリに存在すれば、これを読んでオプションを設定する。これによりPwrakeオプションをコマンドラインに記述する手間を省くことができる。詳細は...
 
 ## Gfarm 関連
 
