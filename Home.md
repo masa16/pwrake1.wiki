@@ -1,4 +1,4 @@
-* [Pwrake.ja](./Pwrake.ja)
+* [Pwrake.ja](Pwrake.ja)
 
-* [Publications](./Publications)
+* [Publications](Publications)
 
