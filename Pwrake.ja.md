@@ -49,6 +49,7 @@
 * `pwrake_conf.yaml` : このファイルが当該ディレクトリに存在すれば、これを読んでオプションを設定する。これによりPwrakeオプションをコマンドラインに記述する手間を省くことができる。詳細は...
 
 ## Gfarm 関連
+* [Gfarm ホームページ](http://datafarm.apgrid.org/index.ja.html)
 
 ## Tested Platform
 * Ruby 1.9.3, 2.0.0-preview1
