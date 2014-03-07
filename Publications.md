@@ -1,3 +1,25 @@
+* 田中昌宏, 建部修見:
+  ワークフローシステムPwrakeにおけるI/O性能を考慮したタスクスケジューリング．
+  情報処理学会研究報告. Vol.2014-HPC-143, No.3, 2014
+  ([HPC143](http://www.ipsj.or.jp/kenkyukai/event/hpc143.html) /
+  [paper](./open/HPC-143-03.pdf) © IPSJ (2014) /
+  [slide](./open/HPC143-03-tanaka-slide.pdf))
+
+* K. T. Murata, H. Watanabe, K. Yamamoto, E. Kimura, M. Tanaka, O. Tatebe, K. Ukawa, K. Muranaga, Y. Suzuki, and H. Kojima, “A high-speed data processing technique for time-sequential satellite observation data,” IEICE Commun. Express, vol. 3, no. 2, pp. 74–79, 2014. ([web](https://www.jstage.jst.go.jp/article/comex/3/2/3_74/_article))
+
+* 田中昌宏, 建部修見:
+  大規模ワークフローに対応したPwrakeシステムの設計と実装,
+  情報処理学会研究報告, Vol.2012-HPC-135, No.14, pp.1-7, 2012年7月.
+  [SWoPP鳥取2012](http://www.hpcc.jp/swopp/swopp2012) /
+  [HPC135](http://www.ipsj.or.jp/sig-reports/HPC/HPC135.html)
+  ([web](https://ipsj.ixsq.nii.ac.jp/ej/?action=pages_view_main&active_action=repository_view_main_item_detail&item_id=83293&item_no=1&page_id=13&block_id=8),
+  [paper](./open/HPC-135-14.pdf) © IPSJ (2012))
+
+* 田中昌宏, 建部修見:
+  並列分散ワークフローシステムPwrakeによる大規模データ処理,
+  宇宙航空研究開発機構研究開発報告 JAXA-RR-11-007(宇宙科学情報解析論文誌第一号), pp.67-75, 2012年3月
+  ([CiNii](http://ci.nii.ac.jp/naid/110009103289), [JAXA repository](http://repository.tksc.jaxa.jp/pl/dr/AA0065236009))
+
 * Masahiro Tanaka, Osamu Tatebe:
   "Workflow Scheduling to Minimize Data Movement using Multi-constraint Graph Partitioning",
   The 12th IEEE/ACM International Symposium on Cluster, Cloud and Grid Computing ([CCGrid2012](http://www.cloudbus.org/ccgrid2012/)),
